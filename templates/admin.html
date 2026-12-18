@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Admin Dashboard</title></head>
+<body>
+    <h1>Admin Dashboard</h1>
+    <h3>Registered Users</h3>
+
+    {% for user in users %}
+        <p>{{ user.username }} - {{ user.role }}</p>
+    {% endfor %}
+
+    <a href="/logout">Logout</a>
+</body>
+</html>

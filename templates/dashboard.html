@@ -1,0 +1,30 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+</head>
+<body>
+    <h1>Welcome, {{ current_user.username }}</h1>
+
+    <p>Role: {{ current_user.role }}</p>
+    <p>Authentication successful.</p>
+
+    <hr>
+
+    <h2>Security Settings</h2>
+
+    <p>
+        <a href="/mfa/setup">Enable Multi-Factor Authentication</a>
+    </p>
+
+    <p>
+        <a href="/biometric/setup">Setup Simulated Biometric Authentication</a>
+    </p>
+
+    <hr>
+
+    <a href="/logout">Logout</a>
+</body>
+</html>
